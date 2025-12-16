@@ -37,11 +37,6 @@ This system manages customers, banks, loans, and transactions while demonstratin
 - Bank balance summary
 - Recent transactions
 - Customer-based transaction history
-- Charts:
-  - Transactions by type
-  - Loan status distribution
-  - Amount by transaction type
-  - Top customers by loan amount
 
 ---
 
@@ -53,10 +48,3 @@ This system manages customers, banks, loans, and transactions while demonstratin
 - **Charts**: Chart.js
 - **Database Driver**: OCI8 (Yajra Laravel OCI8)
 
----
-
-## 🗄️ Database Information
-
-- **Database**: Oracle Database 11g Express Edition
-- **Schema**: `HR`
-- **Connection String**:
